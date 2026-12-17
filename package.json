@@ -2,9 +2,10 @@
   "name": "go-decl-sort",
   "displayName": "Go Decl Sort",
   "description": "Sort Go declarations",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "icon": "icon.png",
   "publisher": "devyongsa",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/devyongsa/go-decl-sort.git"

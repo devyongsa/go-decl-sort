@@ -47,3 +47,7 @@ The command groups declarations in this order.
 8. Helper functions
 
 The sorter anchors `init` declarations, declarations with `//go:` directives, cgo `import "C"`, and `var` declarations with initializers. It preserves the order of specs inside grouped `const`, `var`, and `type` blocks.
+
+## License
+
+MIT

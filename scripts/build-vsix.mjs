@@ -22,7 +22,6 @@ async function main() {
       "@vscode/vsce",
       "package",
       "--allow-missing-repository",
-      "--skip-license",
       "--no-rewrite-relative-links",
       "-o",
       outPath,
