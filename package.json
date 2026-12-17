@@ -1,0 +1,58 @@
+{
+  "name": "go-decl-sort",
+  "displayName": "Go Decl Sort",
+  "description": "Sort Go declarations",
+  "version": "0.0.2",
+  "icon": "icon.png",
+  "publisher": "devyongsa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/devyongsa/go-decl-sort.git"
+  },
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:goDeclSort.sortDeclarations"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "goDeclSort.sortDeclarations",
+        "title": "Go Decl Sort: Sort Declarations"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "goDeclSort.sortDeclarations",
+        "key": "ctrl+alt+s",
+        "mac": "cmd+alt+s",
+        "when": "editorLangId == go"
+      }
+    ]
+  },
+  "scripts": {
+    "build:helper-binaries": "node ./scripts/build-helper-binaries.mjs",
+    "build:vsix": "node ./scripts/build-vsix.mjs",
+    "vscode:prepublish": "npm run build:helper-binaries && npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run build:helper-binaries && npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.109.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
